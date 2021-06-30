@@ -13,3 +13,16 @@ Note: Variable names are not used. Rather, variables are stored based on numbers
 =  `'1' getvar`
 
 Note: Variable names are not used. Rather, variables are stored based on numbers representing memory locations.
+
+![Move](https://raw.githubusercontent.com/AmazingMech2418/images/476de1e5d25a4ca4899daace6275cbd34a196ae7/scratchforth/move.svg)
+
+=  `"10" move`
+
+![Turn right](https://raw.githubusercontent.com/AmazingMech2418/images/476de1e5d25a4ca4899daace6275cbd34a196ae7/scratchforth/turnr.svg)
+
+=  `"15" turnr`
+
+![Turn right](https://raw.githubusercontent.com/AmazingMech2418/images/476de1e5d25a4ca4899daace6275cbd34a196ae7/scratchforth/turnl.svg)
+
+=  `"15" turnl`
+
